@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+    /* 🎨 Colores personalizados */
+    --color-soft-blue: hsl(215, 51%, 70%);
+    --color-cyan: hsl(178, 100%, 50%);
+    --color-very-dark-blue-main-BG: hsl(217, 54%, 11%);
+    --color-very-dark-blue-card-BG: hsl(216, 50%, 16%);
+    --color-very-dark-blue-line: hsl(215, 32%, 27%);
+    --color-white: hsl(0, 0%, 100%);
+
+    /* 🔤 Fuente personalizada */
+    --font-outfit: Outfit;
+}
+
+@font-face {
+    font-family: Outfit;
+    font-style: normal;
+    font-weight: 300 400 600;
+    font-display: swap;
+    src: url("/assets/fonts/Outfit/Outfit-VariableFont_wght.ttf") format("woff2");
+}
+
